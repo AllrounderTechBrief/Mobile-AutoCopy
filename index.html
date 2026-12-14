@@ -3,110 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Media Vault – back up your phone, sorted by trip, then free up space safely</title>
-<meta name="description" content="Windows app: backs up every photo and video from iPhone, Android or camera to your PC, USB drive or NAS, verified with SHA-256, sorted into travel folders like Barcelona 2025/June. Works offline.">
+<title>Media Vault: iPhone and Android Photo Backup for Windows</title>
+<meta name="description" content="Back up phone photos and videos to a Windows PC, USB drive or NAS. SHA-256 checked copies, organised by place and month. Works offline.">
+<link rel="canonical" href="https://mobile-vault.thestreamic.in/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Media Vault">
+<meta property="og:title" content="Media Vault: iPhone and Android Photo Backup for Windows">
+<meta property="og:description" content="Back up phone photos and videos to a Windows PC, USB drive or NAS. SHA-256 checked copies, organised by place and month. Works offline.">
+<meta property="og:url" content="https://mobile-vault.thestreamic.in/">
+<meta property="og:image" content="https://mobile-vault.thestreamic.in/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Media Vault: back up your phone, keep every trip organised">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
-<style>
- .tree{font:15px/1.7 Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;white-space:pre}
- .ok{color:#16a34a;font-weight:700}.warn{color:#d97706;font-weight:700}
- .usp{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
- @media(max-width:900px){.usp,.hero-grid{grid-template-columns:1fr}}
-</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Media Vault", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Back up phone photos and videos to a Windows PC, USB drive or NAS. SHA-256 checked copies, organised by place and month. Works offline.", "url": "https://mobile-vault.thestreamic.in/", "publisher": {"@type": "Organization", "name": "The Streamic", "url": "https://thestreamic.in"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Media Vault available now?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. It is in pre-release testing. Email us to join early access."}}, {"@type": "Question", "name": "Do I need the internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Place names come from a built-in offline list (GeoNames)."}}, {"@type": "Question", "name": "Can it delete photos from my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "No. You delete them yourself in the Photos app, after checking in Media Vault which items are backed up. With iCloud Photos on, deletions also apply to iCloud and your other synced devices."}}, {"@type": "Question", "name": "Will it delete anything without asking?", "acceptedAnswer": {"@type": "Answer", "text": "No. Backup only reads the phone. Cleanup applies only to verified items you select and confirm."}}, {"@type": "Question", "name": "What happens to photos without GPS?", "acceptedAnswer": {"@type": "Answer", "text": "They take the place of photos taken within 6 hours. Otherwise they go to “Unknown Location” with the year, which you can rename."}}, {"@type": "Question", "name": "Does it move my existing archive?", "acceptedAnswer": {"@type": "Answer", "text": "No. Media Vault writes into its own “Media Vault” folder on the drive you choose."}}, {"@type": "Question", "name": "Is there a Mac version?", "acceptedAnswer": {"@type": "Answer", "text": "No. Media Vault is for Windows."}}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
   <a class="brand" href="#">Media Vault</a>
-  <nav><a href="#why">Why</a><a href="#how">How it works</a><a href="#safe">Safety</a><a href="#buy">Get it</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Main"><a href="#features">Features</a><a href="#how">How it works</a><a href="#safe">Privacy</a><a href="#requirements">Requirements</a><a href="#faq">FAQ</a></nav>
+  <a class="btn primary small-btn" href="#access">Early access</a>
 </div></header>
 
+<main id="main">
 <section class="hero"><div class="wrap hero-grid">
   <div>
-    <p class="kicker">Windows app · works offline · no subscription</p>
-    <h1>Every photo and video.<br>Backed up, sorted by trip,<br>verified twice.</h1>
-    <p class="lead">Plug in your iPhone or Android phone. Media Vault copies everything to your PC, USB drive or NAS in original quality,
-      checks each file with SHA-256, files it into folders like <strong>Barcelona 2025 / June</strong> – and then helps you
-      free up phone space, removing only what is safely backed up.</p>
-    <p class="actions"><a class="btn primary" href="#buy">Get Media Vault</a><a class="btn" href="#how">How it works</a></p>
+    <p class="kicker">Windows app · Works offline · Coming soon</p>
+    <h1>Back up your phone. Keep every trip organised.</h1>
+    <p class="lead">Media Vault backs up photos and videos from your iPhone or Android phone to your Windows PC, USB drive or NAS. Each copy is verified and filed by place and month, ready for you to review before you clear space.</p>
+    <p class="actions"><a class="btn primary" href="#access">Join Early Access</a><a class="btn" href="#how">See How It Works</a></p>
   </div>
-  <div class="tree">📁 Media Vault
+  <figure>
+    <div class="tree">📁 Media Vault
  ├─ 📁 Barcelona 2025
- │   ├─ 📁 June     <span class="ok">✔ 412 verified</span>
- │   └─ 📁 July     <span class="ok">✔ 96 verified</span>
- ├─ 📁 Zürich 2025
- │   └─ 📁 October  <span class="ok">✔ 233 verified</span>
- ├─ 📁 Dublin 2026
- │   └─ 📁 March    <span class="ok">✔ 58 verified</span>
- └─ 📁 Unknown Location 2026
-     └─ 📁 April    <span class="warn">rename me</span></div>
+ │   └─ 📁 June
+ ├─ 📁 Paris 2026
+ │   └─ 📁 December
+ └─ 📁 Dublin 2026
+     └─ 📁 December</div>
+    <figcaption>Illustrative sample data: folders by place, year and month.</figcaption>
+  </figure>
 </div></section>
 
-<section id="why" class="wrap">
-  <h2>Four jobs, one app</h2>
-  <div class="usp">
-    <article class="card"><h3>1 · Universal backup</h3><p>iPhone, Android and cameras to internal drives, USB disks and NAS/SMB folders. Optional second copy on another drive.</p></article>
-    <article class="card"><h3>2 · Travel memories</h3><p>GPS-aware folders – “Barcelona 2025 / June” – not hundreds of date folders. Offline place names, rename any place.</p></article>
-    <article class="card"><h3>3 · Verified &amp; safe cleanup</h3><p>Every copy hashed while copying and read back again. Review thumbnails 25 at a time; only verified items can leave your phone.</p></article>
-    <article class="card"><h3>4 · Visual vault</h3><p>Thumbnail grid and timeline, full-screen preview, search by place, month, type and device, duplicate finder, restore.</p></article>
+<section id="features" class="wrap">
+  <h2>Back up, organise, check and browse</h2>
+  <div class="grid two">
+    <article class="card"><h3>One place for your phone media</h3><p>Back up iPhone and Android photos and videos to an internal drive, USB disk or NAS folder, with an optional second copy.</p></article>
+    <article class="card"><h3>Find trips by place and month</h3><p>Folders such as “Barcelona 2025 / June”, built from GPS and capture dates. Preview them and rename places before filing.</p></article>
+    <article class="card"><h3>Check the copy before you clear the phone</h3><p>Each file is checked with SHA-256. Review thumbnails 25 at a time and see which items are verified.</p></article>
+    <article class="card"><h3>Browse everything you saved</h3><p>Timeline, thumbnail grid and filters, full-screen preview, duplicate finder and restore. Duplicates are shown, never removed automatically.</p></article>
   </div>
 </section>
 
 <section id="how" class="wrap">
   <h2>How it works</h2>
   <ol class="steps">
-    <li><h3>Choose your drive</h3><p>A USB disk, a second internal drive or a NAS folder (sign-in kept in Windows Credential Manager). Add a second drive for two copies.</p></li>
-    <li><h3>Plug in your phone</h3><p>iPhone: tap Trust. Android: choose “File transfer”. The backup starts by itself; only new items are copied.</p></li>
-    <li><h3>Check the trip folders</h3><p>See the folder tree before anything is filed. Rename “Barcelona” to “Barcelona with Mum” if you like.</p></li>
-    <li><h3>Free up space</h3><p>“Backup completed! Review your media and free up phone storage?” Pick what to remove – Media Vault does the rest, safely.</p></li>
+    <li><h3>Choose a destination</h3><p>Pick a drive or NAS folder. NAS sign-in is kept in Windows Credential Manager.</p></li>
+    <li><h3>Connect and scan</h3><p>Plug in your phone. On iPhone tap Trust; on Android choose “File transfer”.</p></li>
+    <li><h3>Preview and back up</h3><p>Check the place and month folders, then file the verified copies.</p></li>
+    <li><h3>Review and free space</h3><p>See what is backed up, then decide what to remove from the phone.</p></li>
   </ol>
 </section>
 
 <section id="safe" class="wrap">
-  <h2>Built to never lose a photo</h2>
+  <h2>Trust and privacy</h2>
   <div class="grid">
-    <article class="card"><h3>SHA-256, twice</h3><p>Hashed while copying, then the written file is read back and hashed again. Any difference and the file is not filed.</p></article>
-    <article class="card"><h3>Never overwrites</h3><p>Original names and quality are kept. A name that is taken gets “(2)” – existing files are never replaced or moved.</p></article>
-    <article class="card"><h3>Resumes after a pull-out</h3><p>Unplugged mid-copy? Everything finished is safe; the rest continues next time. Half-written files are cleaned up.</p></article>
-    <article class="card"><h3>Deletes only what you approve</h3><p>Only items with the required verified copies can be selected. Just before removal, the backup is hashed again and the phone file is re-identified.</p></article>
-    <article class="card"><h3>Stops if the phone disconnects</h3><p>Cleanup halts at once and tells you exactly what was and wasn't removed.</p></article>
-    <article class="card"><h3>Private by design</h3><p>No account, no cloud, no tracking. Your photos and their GPS never leave your PC.</p></article>
+    <article class="card"><h3>SHA-256 verification</h3><p>Each file is hashed while copying, then read back from the destination and hashed again.</p></article>
+    <article class="card"><h3>No overwriting</h3><p>Original names are kept. If a name is taken, the new file gets “(2)”.</p></article>
+    <article class="card"><h3>Incremental and resumable</h3><p>Later backups copy what is new. An interrupted backup continues next time.</p></article>
+    <article class="card"><h3>Original files</h3><p>Files are copied as the phone provides them, without re-encoding.</p></article>
+    <article class="card"><h3>Deletion needs your approval</h3><p>Only verified items qualify, and the backup is checked again just before removal.</p></article>
+    <article class="card"><h3>Local processing</h3><p>No account, cloud upload or tracking. Place names are looked up on your PC.</p></article>
   </div>
 </section>
 
-<section class="wrap honest">
-  <h2>Honest notes</h2>
-  <ul>
-    <li><strong>iPhone cleanup:</strong> Windows doesn't let apps delete from an iPhone. Media Vault shows exactly which items are safely backed up; you delete them in the Photos app (then empty “Recently Deleted”; with iCloud Photos on, they also go from iCloud).</li>
-    <li><strong>Android cleanup:</strong> works where the phone allows deleting over USB (“File transfer” mode); Media Vault checks this first.</li>
-    <li><strong>Testing:</strong> the backup, verification, cleanup and vault logic is covered by automated tests with simulated phones and drives. Real-device results are listed in the release notes.</li>
-    <li><strong>HEIC/RAW thumbnails</strong> use Windows' own codecs (for HEIC, the free “HEIF Image Extensions” from the Microsoft Store).</li>
-  </ul>
-</section>
-
-<section id="buy" class="wrap">
-  <h2>Get Media Vault</h2>
-  <div class="grid products">
-    <article class="card"><h3>Media Vault</h3><p>Backs up every photo and video from your iPhone, Android phone or camera to your PC, USB drive or NAS – verified twice, sorted into travel folders like &quot;Barcelona 2025\June&quot; – then helps you free up phone space safely.</p><span class="btn disabled">Coming soon</span></article>
-  </div>
-  <p class="note">One licence: one person, up to two Windows PCs. Version 1.0.0. See the <a href="terms.html">terms</a> and <a href="eula.html">licence agreement</a>.</p>
-</section>
-
-<section class="wrap">
-  <h2>What you need</h2>
+<section id="requirements" class="wrap">
+  <h2>Requirements and compatibility</h2>
   <ul class="plain">
-    <li>Windows 10 or 11, 64-bit. Nothing else to install.</li>
-    <li>iPhone: the free “Apple Devices” app from the Microsoft Store if Windows doesn't see the phone.</li>
-    <li>A drive with room for your photos and videos – a USB disk or NAS is ideal.</li>
+    <li>Windows 10 or 11, 64-bit.</li>
+    <li>iPhone: Apple’s free “Apple Devices” app may be needed for Windows to see the phone.</li>
+    <li>iPhone cleanup is manual: delete items in the Photos app, then empty “Recently Deleted”. With iCloud Photos on, they are also deleted from iCloud and synced devices.</li>
+    <li>Android connects over USB in “File transfer” (MTP) mode. Direct cleanup depends on the phone allowing it.</li>
+    <li>HEIC thumbnails need Microsoft’s HEIF Image Extensions; RAW thumbnails need a matching Windows codec.</li>
+    <li>A drive with enough free space for your photos and videos.</li>
   </ul>
+</section>
+
+<section id="access" class="wrap">
+  <h2>Join early access</h2>
+  <div class="card cta">
+    <p>Media Vault is in pre-release testing. Automated tests use simulated phones and drives; testing on real phones and NAS devices is still to be completed.</p>
+    <p>Licence: one person, up to two Windows PCs, no subscription. Price to be confirmed.</p>
+    <p class="actions"><a class="btn primary" href="mailto:thestreamic@gmail.com?subject=Media%20Vault%20early%20access">Email to join early access</a></p>
+    <p class="small">Or write to thestreamic@gmail.com. See the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
 </section>
 
 <section id="faq" class="wrap">
   <h2>Questions</h2>
+  <details><summary>Is Media Vault available now?</summary><p>Not yet. It is in pre-release testing. Email us to join early access.</p></details>
   <details><summary>Do I need the internet?</summary><p>No. Place names come from a built-in offline list (GeoNames).</p></details>
-  <details><summary>Will it delete anything without asking?</summary><p>Never. Backup only reads the phone. Cleanup removes only items you select, after a final confirmation, and only if they are verified in your backup.</p></details>
-  <details><summary>What happens with photos without GPS?</summary><p>They take the place of photos you took within 6 hours; otherwise they go to “Unknown Location &lt;year&gt;”, which you can rename.</p></details>
-  <details><summary>Does it move my existing archive?</summary><p>No. Media Vault writes only into its own “Media Vault” folder on the drive you choose.</p></details>
-  <details><summary>Mac?</summary><p>No, Windows only.</p></details>
+  <details><summary>Can it delete photos from my iPhone?</summary><p>No. You delete them yourself in the Photos app, after checking in Media Vault which items are backed up. With iCloud Photos on, deletions also apply to iCloud and your other synced devices.</p></details>
+  <details><summary>Will it delete anything without asking?</summary><p>No. Backup only reads the phone. Cleanup applies only to verified items you select and confirm.</p></details>
+  <details><summary>What happens to photos without GPS?</summary><p>They take the place of photos taken within 6 hours. Otherwise they go to “Unknown Location” with the year, which you can rename.</p></details>
+  <details><summary>Does it move my existing archive?</summary><p>No. Media Vault writes into its own “Media Vault” folder on the drive you choose.</p></details>
+  <details><summary>Is there a Mac version?</summary><p>No. Media Vault is for Windows.</p></details>
 </section>
+</main>
 
 <footer class="foot"><div class="wrap">
   <p>© 2026 The Streamic · <a href="mailto:thestreamic@gmail.com">thestreamic@gmail.com</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="eula.html">Licence</a> · <a href="notices.html">Third-party notices</a></p>

@@ -62,5 +62,19 @@ details p { color: var(--sub); margin: 10px 0 0; }
 }
 @media (max-width: 600px) {
   .steps, .grid { grid-template-columns: 1fr; }
-  nav { display: none; }
+  .bar { flex-wrap: wrap; }
+  nav { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 16px; }
+  nav a { white-space: nowrap; padding: 4px 0; }
 }
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 96px; }
+.hero h1 { text-wrap: balance; }
+.grid.two { grid-template-columns: 1fr 1fr; }
+.tree { font: 15px/1.8 Consolas, monospace; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; white-space: pre; overflow-x: auto; box-shadow: 0 12px 40px rgba(0,0,0,.10); }
+.hero-grid > * { min-width: 0; }
+.small-btn { padding: 8px 16px; font-size: 14px; }
+.cta p { margin: 0 0 8px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; top: 8px; z-index: 10; background: var(--bg); padding: 8px; }
+@media (max-width: 600px) { .grid.two { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
