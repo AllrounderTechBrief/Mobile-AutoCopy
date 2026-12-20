@@ -50,3 +50,4 @@ details{background:var(--card);border:1px solid var(--line);border-radius:12px;p
 @media(max-width:760px){.bar{flex-wrap:wrap}nav{order:3;width:100%;overflow-x:auto;gap:18px}}
 @media(max-width:600px){section{padding:52px 0}.steps,.grid{grid-template-columns:1fr}.app{grid-template-columns:1fr}aside{display:none}.trips{gap:6px}.trip{font-size:11px}.cover{height:58px}.thumbs{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.related{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.related li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}.related a{display:block;color:var(--light);font-weight:700;font-size:19px;text-underline-offset:4px;margin-bottom:6px}.related span{color:var(--sub);font-size:16px;line-height:1.5;display:block}.related-lead{margin-left:0;max-width:62ch}
